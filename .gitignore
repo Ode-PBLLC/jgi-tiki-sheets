@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+venv/
+.venv/
+env/
+.env
+*.egg-info/
+.eggs/
+
+# IDE / OS
+.idea/
+.DS_Store
+*.swp
+*.swo
+
+# Pipeline outputs (keep structure, ignore large/generated)
+pipeline/scratch/
